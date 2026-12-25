@@ -73,4 +73,4 @@ This Website does not use Google Analytics, relying instead on [Plausible](https
 - [Virginia Consumer Data Protection Act](https://www.oag.state.va.us/consumer-protection/files/tips-and-info/Virginia-Consumer-Data-Protection-Act-Summary-2-2-23.pdf).
   {{% /alert %}}
 
-You may contact the owner and [Data Controller](https://iapp.org/resources/article/data-controller/) by snail mail at the following address: Donald Jenkins, 99 Wall Street, Suite 1047, New York NY 10005, or by email using the [Contact Form](/contact) on this website.
+You may contact the owner and [Data Controller](https://gdpr-info.eu/art-4-gdpr/) by snail mail at the following address: Donald Jenkins, 99 Wall Street, Suite 1047, New York NY 10005, or by email using the [Contact Form](/contact) on this website.
