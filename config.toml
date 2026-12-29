@@ -17,7 +17,6 @@ disableKinds = ["robotsTXT"]
 disableHugoGeneratorInject = 'true'
 # relativeURLs = 'true'
 contentDir = 'content'
-enableInlineShortcodes = true
 enableGitInfo = true
 enableRobotsTXT = true
 # Hugo removed the top-level `paginate` key in 0.128; on 0.165 it is SILENTLY
